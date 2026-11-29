@@ -10,8 +10,7 @@
 "Make me normal, next time, God."
 
 <p align="center">
-<img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/c6e4439c-4553-4ab5-8ecb-08806b324945" />
-
+<img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/273e7cf6-5ed0-408a-9b83-801d97c429b4" />
 
 
 <p align="center">
