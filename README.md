@@ -3,7 +3,8 @@
 
 
 <p align="center">
-<img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/a3f44bb4-1346-4d04-b127-9d80335ea42d" />
+<img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/0a31a3aa-b818-4b65-ac4d-35a962fb27d8" />
+
 
 <p align="center">
 "Make me normal, next time, God."
